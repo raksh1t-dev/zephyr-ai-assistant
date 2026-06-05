@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ZEPHYR – AI Voice Assistant</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+</head>
+<body>
+<div class="bg-canvas"></div>
+<div class="grid-lines"></div>
+
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+      </svg>
+    </div>
+    <span class="logo-name">ZEPHYR</span>
+    <span class="logo-ver">v2.0</span>
+  </div>
+  <div class="header-right">
+    <div class="status-badge"><div class="live-dot"></div>ONLINE</div>
+  </div>
+</header>
+
+<main>
+  <div class="orb-section">
+    <div class="orb-container">
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="orb-core" id="orbCore"></div>
+    </div>
+    <div class="orb-label" id="orbLabel">IDLE</div>
+  </div>
+
+  <div class="intro-section">
+    <div class="intro-eyebrow">⚡ Next-Gen Voice AI Assistant</div>
+    <h1 class="intro-title">Hi, I'm <span class="shimmer">ZEPHYR</span></h1>
+    <p class="intro-sub">Talk to me with your voice or type. I open websites, tell time,<br/>answer anything, and actually <i>do</i> things for you.</p>
+  </div>
+
+  <div class="cmd-grid">
+    <div class="cmd-pill" onclick="sendQuick('open youtube')"><span>▶️</span> "Open YouTube"</div>
+    <div class="cmd-pill" onclick="sendQuick('open google')"><span>🔍</span> "Open Google"</div>
+    <div class="cmd-pill" onclick="sendQuick('what time is it')"><span>🕐</span> "What time is it"</div>
+    <div class="cmd-pill" onclick="sendQuick('tell me a joke')"><span>😂</span> "Tell me a joke"</div>
+    <div class="cmd-pill" onclick="sendQuick('open github')"><span>🐙</span> "Open GitHub"</div>
+    <div class="cmd-pill" onclick="sendQuick('open whatsapp')"><span>💬</span> "Open WhatsApp"</div>
+    <div class="cmd-pill" onclick="sendQuick('open linkedin')"><span>💼</span> "Open LinkedIn"</div>
+    <div class="cmd-pill" onclick="sendQuick('open instagram')"><span>📸</span> "Open Instagram"</div>
+    <div class="cmd-pill" onclick="sendQuick('give me a coding tip')"><span>💡</span> "Coding Tip"</div>
+    <div class="cmd-pill" onclick="sendQuick('search AI trends 2025')"><span>🔎</span> "Search anything"</div>
+  </div>
+
+  <div class="chat-wrap">
+    <div class="chat-window">
+      <div class="chat-topbar">
+        <div class="topbar-left">
+          <div class="traffic-dots">
+            <div class="dot dot-r"></div>
+            <div class="dot dot-y"></div>
+            <div class="dot dot-g"></div>
+          </div>
+          <span class="topbar-title">ZEPHYR INTERFACE</span>
+        </div>
+        <button class="clear-btn" onclick="clearChat()">Clear Chat</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="msg ai">
+          <div class="msg-avatar ai">Z</div>
+          <div class="bubble">
+            <b>Hey! I'm ZEPHYR</b> — your voice-powered AI assistant. 👋<br/>
+            I can <b>open websites</b>, tell you the <b>time</b>, <b>search Google</b>, answer questions, crack jokes, and do real tasks.<br/><br/>
+            🎙️ <b>Hit the mic button</b> and speak — or just type below!
+            <div class="qchips">
+              <div class="qchip" onclick="sendQuick('What can you do?')">What can you do?</div>
+              <div class="qchip" onclick="sendQuick('open youtube')">Open YouTube</div>
+              <div class="qchip" onclick="sendQuick('what time is it')">Current Time</div>
+              <div class="qchip" onclick="sendQuick('give me a coding tip')">Coding Tip</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="input-area">
+        <input class="txt-input" id="userInput" type="text" placeholder='Try: "open youtube" or "what time is it"...' onkeydown="if(event.key==='Enter') handleSend()" autocomplete="off"/>
+        <button class="btn-send" onclick="handleSend()" title="Send">➤</button>
+        <button class="btn-mic" id="micBtn" onclick="toggleMic()" title="Click to speak">🎙️</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-row">
+    <div class="info-card">
+      <div class="card-icon">🎙️</div>
+      <div class="card-title">Real Voice Control</div>
+      <div class="card-desc">Speak naturally — opens sites, searches, answers. All hands-free.</div>
+    </div>
+    <div class="info-card">
+      <div class="card-icon">⚡</div>
+      <div class="card-title">Instant Actions</div>
+      <div class="card-desc">Say "open YouTube" — it actually opens. Real commands, real results.</div>
+    </div>
+    <div class="info-card">
+      <div class="card-icon">🧠</div>
+      <div class="card-title">AI Responses</div>
+      <div class="card-desc">Coding tips, facts, jokes, time, date, and smart fallbacks.</div>
+    </div>
+  </div>
+</main>
+
+<footer>Built by <b>Rakshit</b> &nbsp;·&nbsp; ZEPHYR AI v2.0 &nbsp;·&nbsp; 2025 &nbsp;·&nbsp; Portfolio Project</footer>
+
+<div class="voice-toast" id="voiceToast">
+  <div class="voice-toast-dot"></div>
+  <span id="voiceToastText">Listening...</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
