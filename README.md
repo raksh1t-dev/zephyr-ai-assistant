@@ -9,153 +9,192 @@
 
 ---
 
-## ✨ Features
+## 🚀 Features
 
-- 🎙️ **Real Voice Commands** — Say "open YouTube" and it opens. Actually works.
-- 🗣️ **Text-to-Speech** — ZEPHYR speaks back to you
-- 🌐 **Opens 15+ Websites** — YouTube, GitHub, LinkedIn, WhatsApp, Spotify, Gmail, Maps, Netflix, Reddit, Amazon & more
-- 🔍 **Google Search** — Say "search AI trends 2025" → opens Google with that search
-- 🌐 **Fetch IP Address** — Say "what is my IP"
-- ⏰ **Live Time & Date**
-- 💻 **Coding Tips, Jokes, Facts, Q&A**
-- 🧠 **Smart Fallback** — Suggests Google search for unknown questions
-- 🎨 **Futuristic Dark UI** — Animated orb, glowing grid, particles
+### 🎙️ Voice Input
 
----
+* Speak naturally using your microphone.
+* Built using the Web Speech API.
+* Real-time voice recognition.
 
-## 🚀 Live Demo
+### 🔊 Voice Output
 
-**👉 [Try ZEPHYR Live](https://YOUR-USERNAME.github.io/zephyr-ai)**
+* AI responses are spoken back automatically.
+* Natural text-to-speech experience.
 
----
+### 🧠 Gemini AI Integration
 
-## 🎙️ Voice Command List
+* Powered by Google Gemini.
+* Answers general questions.
+* Provides coding help, explanations, and knowledge-based responses.
 
-| Say This | What Happens |
-|---|---|
-| "Open YouTube" | Opens youtube.com |
-| "Open Google" | Opens google.com |
-| "Open GitHub" | Opens github.com |
-| "Open LinkedIn" | Opens linkedin.com |
-| "Open WhatsApp" | Opens web.whatsapp.com |
-| "Open Instagram" | Opens instagram.com |
-| "Open Spotify" | Opens open.spotify.com |
-| "Open Gmail" | Opens mail.google.com |
-| "Open Netflix" | Opens netflix.com |
-| "Open Maps" | Opens maps.google.com |
-| "Open Reddit" | Opens reddit.com |
-| "Open Amazon" | Opens amazon.in |
-| "Search [anything]" | Searches Google |
-| "What time is it" | Tells current time |
-| "What's today's date" | Tells date |
-| "Tell me a joke" | Tells a joke |
-| "Give me a coding tip" | Dev advice |
-| "What is my IP" | Fetches your IP |
+### ⚡ Smart Commands
+
+Supports browser actions such as:
+
+* Open YouTube
+* Open Google
+* Open GitHub
+* Open LinkedIn
+* Open Instagram
+* Open WhatsApp
+
+### 🎨 Modern UI
+
+* Futuristic cyber-inspired design
+* Animated AI orb
+* Dynamic status indicators
+* Responsive chat interface
 
 ---
 
-## 📁 Project Structure
+## 📸 Screenshots
 
+### Home Screen
+
+![Home Screen](screenshots/home-screen.png)
+
+### Voice Listening Mode
+
+![Voice Mode](screenshots/voice-mode.png)
+
+### Gemini AI Conversation
+
+![Gemini Chat](screenshots/gemini-chat.png)
+
+### Website Command Execution
+
+![Website Command](screenshots/website-command.png)
+
+---
+
+## 🏗️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+
+### Backend
+
+* Node.js
+* Express.js
+
+### AI
+
+* Google Gemini API
+
+### Browser APIs
+
+* Speech Recognition API
+* Speech Synthesis API
+
+---
+
+## 📂 Project Structure
+
+```text
+zephyr-ai-assistant
+│
+├── backend
+│   ├── server.js
+│   ├── package.json
+│   ├── package-lock.json
+│   └── .env
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── .gitignore
 ```
-zephyr-ai/
-├── index.html    ← Everything is here (HTML + CSS + JS in one file)
-└── README.md     ← This guide
-```
 
 ---
 
-## 💻 How to Run on Your Laptop (Step by Step)
+## ⚙️ Installation
 
-### ✅ Method 1 — Just Double Click (Easiest)
-
-```
-1. Download the "index.html" file to your laptop
-2. Right-click it → Open with → Google Chrome
-3. Done! ZEPHYR opens in your browser instantly.
-```
-
-> ⚠️ **Must use Chrome or Edge** — Voice features don't work in Firefox.
-
----
-
-### ✅ Method 2 — Run in VS Code with Live Server
-
-**Step 1: Download VS Code**
-- Go to https://code.visualstudio.com
-- Download and install it
-
-**Step 2: Install Live Server Extension**
-- Open VS Code
-- Press `Ctrl + Shift + X` (opens Extensions panel)
-- Search: `Live Server`
-- Click **Install** (by Ritwick Dey)
-
-**Step 3: Open Your Project**
-- Press `Ctrl + Shift + N` to open a new VS Code window
-- Go to `File → Open Folder`
-- Select the `zephyr-ai` folder
-- You'll see `index.html` in the left sidebar
-
-**Step 4: Start Live Server**
-- Right-click on `index.html` in the sidebar
-- Click **"Open with Live Server"**
-- Chrome opens at `http://127.0.0.1:5500`
-- ZEPHYR is now running! ✅
-
-**Step 5: Allow Microphone**
-- When Chrome asks "allow microphone" → click **Allow**
-- Now click the 🎙️ mic button and speak!
-
----
-
-## 🌐 Deploy to GitHub Pages (Free Hosting)
-
-### Step 1 — Create GitHub Account
-Go to https://github.com and sign up (free)
-
-### Step 2 — Create a New Repository
-- Click the `+` button (top right) → New repository
-- Name it: `zephyr-ai`
-- Make it **Public**
-- Click **Create repository**
-
-### Step 3 — Push Your Code
-Open VS Code terminal (`Ctrl + ~`) and run:
+### 1. Clone Repository
 
 ```bash
-git init
-git add .
-git commit -m "Add ZEPHYR AI Voice Assistant"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/zephyr-ai.git
-git push -u origin main
+git clone https://github.com/raksh1t-dev/zephyr-ai-assistant.git
+cd zephyr-ai-assistant
 ```
 
-*(Replace YOUR-USERNAME with your GitHub username)*
+### 2. Install Dependencies
 
-### Step 4 — Enable GitHub Pages
-- Go to your repo on GitHub
-- Click **Settings** → Scroll to **Pages**
-- Under Source: select `main` branch → folder `/root`
-- Click **Save**
-- Wait 1-2 minutes
-
-### Step 5 — Your Site is Live! 🎉
-```
-https://YOUR-USERNAME.github.io/zephyr-ai
+```bash
+cd backend
+npm install
 ```
 
-Add this link to your **resume**, **LinkedIn**, and **GitHub profile**!
+### 3. Create Environment File
+
+Create a `.env` file inside the `backend` folder.
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+PORT=5000
+```
+
+### 4. Run Backend
+
+```bash
+node server.js
+```
+
+You should see:
+
+```text
+Server running on port 5000
+```
+
+### 5. Run Frontend
+
+Open `index.html` using Live Server in VS Code.
 
 ---
 
-## 🙋 Built By
+## 🔄 How It Works
 
-**Rakshit** — B.Tech Final Year Student  
-Built to demonstrate modern frontend development, voice API integration, and AI assistant design.
+```text
+User Voice/Text
+        ↓
+Frontend (HTML/CSS/JS)
+        ↓
+Express Backend
+        ↓
+Gemini API
+        ↓
+AI Response
+        ↓
+Text + Voice Output
+```
 
 ---
 
-## 📄 License
+## 🎯 Future Improvements
 
-MIT — Free to use, modify, and showcase.
+* Conversation memory
+* Chat history
+* User authentication
+* Theme customization
+* Desktop assistant version using Electron
+* Application launcher commands
+* Deployment
+
+---
+
+## 👨‍💻 Author
+
+**Rakshit Tomar**
+
+GitHub: https://github.com/raksh1t-dev
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a star on GitHub.
+
+
